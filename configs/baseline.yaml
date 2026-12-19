@@ -1,0 +1,35 @@
+seed: 42
+
+data:
+  root: data/
+  manifest: data/manifest.csv
+  sample_rate: 16000
+  segment_seconds: 4
+  window_seconds: 4
+  hop_seconds: 4
+
+features:
+  n_mels: 80
+  n_fft: 1024
+  hop_length: 256
+  fmin: 0
+  fmax: 8000
+
+model:
+  name: resnet18
+  num_classes: 2
+  pretrained: false
+
+training:
+  batch_size: 32
+  epochs: 20
+  learning_rate: 0.0003
+  num_workers: 4
+  early_stopping_patience: 5
+
+evaluation:
+  codecs: [none, mp3_128, mp3_320, aac, opus]
+
+paths:
+  checkpoints: checkpoints/
+  reports: reports/checkpoint2/

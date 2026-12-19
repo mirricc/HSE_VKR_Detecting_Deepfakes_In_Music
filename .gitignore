@@ -1,0 +1,36 @@
+# Decisions and work-in-progress notes
+decisions/
+
+# Data and artifacts (large, not tracked)
+data/
+checkpoints/
+artifacts/
+runs/
+
+# Audio files
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+*.aac
+*.opus
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Logs and caches
+*.log
+.cache/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
