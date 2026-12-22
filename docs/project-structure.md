@@ -28,11 +28,16 @@ HSE_VKR_Detecting_Deepfakes_In_Music/
 │       ├── __init__.py
 │       └── baseline.py        # модель-классификатор
 ├── notebooks/                 # ноутбуки по задачам (читаемый слой)
-│   ├── 01_dataset_manifest.ipynb
-│   ├── 02_split.ipynb
-│   ├── 03_eda.ipynb
-│   ├── 04_baseline.ipynb
-│   └── 05_codec_benchmark.ipynb
+│   ├── ctrsvdd/
+│   │   ├── 01_dataset_manifest.ipynb
+│   │   ├── 02_split.ipynb
+│   │   ├── 03_eda.ipynb
+│   │   ├── 04_baseline.ipynb
+│   │   ├── 05_codec_benchmark.ipynb
+│   │   ├── 06_improved_baseline.ipynb
+│   │   └── 07_generator_analysis.ipynb
+│   └── singfake/
+│       └── 01_singfake_prepare.ipynb
 ├── reports/
 │   └── checkpoint2/           # отчёты по чекпоинтам
 ├── docs/                      # документация
@@ -129,7 +134,7 @@ HSE_VKR_Detecting_Deepfakes_In_Music/
 
 | Каталог | Назначение |
 | :--- | :--- |
-| `notebooks/` | Ноутбуки по задачам: `01` сбор данных и манифест, `02` сплиты, `03` EDA, `04` baseline, `05` замер на кодеках |
+| `notebooks/` | Ноутбуки по задачам в подпапках: `ctrsvdd/` (01–07), `singfake/` (01) |
 | `reports/checkpoint2/` | Отчёт, графики и таблицы метрик по чекпоинту 2 |
 | `docs/` | Документация (включая этот файл и текст ВКР) |
 | `decisions/` | Планы (`plans/`) и сделанное (`implemented/`) в `.md`; не входит в git |
