@@ -3,6 +3,9 @@ decisions/
 plan.md
 next_steps.md
 
+# Secrets
+.env
+
 # Data and artifacts (large, not tracked)
 data/
 checkpoints/

@@ -35,9 +35,15 @@ HSE_VKR_Detecting_Deepfakes_In_Music/
 │   │   ├── 04_baseline.ipynb
 │   │   ├── 05_codec_benchmark.ipynb
 │   │   ├── 06_improved_baseline.ipynb
-│   │   └── 07_generator_analysis.ipynb
+│   │   ├── 07_generator_analysis.ipynb
+│   │   ├── 08_generator_splits.ipynb
+│   │   ├── 09_augmentation.ipynb
+│   │   ├── 10_demucs.ipynb
+│   │   └── 11_ablation.ipynb
 │   └── singfake/
-│       └── 01_singfake_prepare.ipynb
+│       ├── 01_singfake_prepare.ipynb
+│       ├── 02_singfake_eda.ipynb
+│       └── 03_singfake_baseline.ipynb
 ├── reports/
 │   └── checkpoint2/           # отчёты по чекпоинтам
 ├── docs/                      # документация

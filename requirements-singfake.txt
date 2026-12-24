@@ -1,0 +1,12 @@
+# SingFake pipeline deps. Проверенный совместимый стек (2026-12-22):
+# pyannote.audio 3.4.0 использует torchaudio.load/info -> нужен torchaudio 2.8 (без torchcodec).
+# pytorch-metric-learning<3, иначе тянет torch>=2.14 и ломает CUDA-стек.
+# torch/torchaudio/torchvision ставятся с CUDA-индекса cu128.
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.8.0+cu128
+torchaudio==2.8.0+cu128
+torchvision==0.23.0+cu128
+pytorch-metric-learning==2.9.0
+demucs==4.1.0
+pyannote.audio==3.4.0
+pydub
