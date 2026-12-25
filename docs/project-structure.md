@@ -41,16 +41,25 @@ HSE_VKR_Detecting_Deepfakes_In_Music/
 │   │   ├── 09_augmentation.ipynb
 │   │   ├── 10_demucs.ipynb
 │   │   └── 11_ablation.ipynb
-│   └── singfake/
-│       ├── 01_singfake_prepare.ipynb
-│       ├── 02_singfake_eda.ipynb
-│       ├── 03_singfake_baseline.ipynb
-│       └── 04_two_stream.ipynb
+│   ├── singfake/
+│   │   ├── 01_singfake_prepare.ipynb
+│   │   ├── 02_singfake_eda.ipynb
+│   │   ├── 03_singfake_baseline.ipynb
+│   │   └── 04_two_stream.ipynb
+│   └── echoes/
+│       ├── 01_echoes_prepare.ipynb
+│       ├── 02_echoes_split.ipynb
+│       ├── 03_echoes_eda.ipynb
+│       ├── 04_echoes_baseline.ipynb
+│       ├── 05_tta_vs_ata.ipynb
+│       ├── 06_shortcut.ipynb
+│       └── 07_lopo.ipynb
 ├── reports/
 │   ├── main-report.md         # ГЛАВНЫЙ сводный отчёт по всем ключевым результатам
 │   ├── checkpoint2/report.md  # детальный отчёт по baseline (чекпоинт 2)
 │   ├── stage4/report.md       # детальный отчёт по этапу 4 и экспериментам CtrSVDD
-│   └── singfake/report.md     # детальный отчёт по SingFake
+│   ├── singfake/report.md     # детальный отчёт по SingFake
+│   └── echoes/report.md       # детальный отчёт по Echoes
 ├── docs/                      # документация
 └── decisions/                 # планы и наработки (в gitignore)
 ```
@@ -146,10 +155,11 @@ HSE_VKR_Detecting_Deepfakes_In_Music/
 
 | Каталог | Назначение |
 | :--- | :--- |
-| `notebooks/` | Ноутбуки по задачам в подпапках: `ctrsvdd/` (01–11), `singfake/` (01–04) |
+| `notebooks/` | Ноутбуки по задачам в подпапках: `ctrsvdd/` (01–11), `singfake/` (01–04), `echoes/` (01–07) |
 | `reports/main-report.md` | **Главный сводный отчёт**: ключевые результаты, выводы, ограничения, навигация |
 | `reports/checkpoint2/` | Отчёт, графики и таблицы метрик по чекпоинту 2 |
 | `reports/stage4/` | Отчёт по этапу 4: улучшенный baseline, LOGO, augmentation, Demucs, ablation |
 | `reports/singfake/` | Отчёт по SingFake: сбор, EDA, baseline, mixtures, two-stream |
+| `reports/echoes/` | Отчёт по Echoes: сбор, FMA bona fide, состав |
 | `docs/` | Документация (включая этот файл и текст ВКР) |
 | `decisions/` | Планы (`plans/`) и сделанное (`implemented/`) в `.md`; не входит в git |
