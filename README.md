@@ -12,6 +12,12 @@
 **Илья Скворцов**  
 ---
 
+## Отчёты
+
+- **Главный сводный отчёт (ключевые результаты):** [`reports/main-report.md`](reports/main-report.md)
+- Детальные отчёты: [`reports/checkpoint2/report.md`](reports/checkpoint2/report.md), [`reports/stage4/report.md`](reports/stage4/report.md), [`reports/singfake/report.md`](reports/singfake/report.md)
+---
+
 ## План работы
 
 

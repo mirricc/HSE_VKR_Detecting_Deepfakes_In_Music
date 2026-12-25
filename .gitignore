@@ -2,6 +2,7 @@
 decisions/
 plan.md
 next_steps.md
+AGENTS.md
 
 # Secrets
 .env

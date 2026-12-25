@@ -7,6 +7,7 @@
 ```
 HSE_VKR_Detecting_Deepfakes_In_Music/
 ├── README.md                  # описание проекта и план работ
+├── AGENTS.md                  # соглашения проекта и требования (локально, не входит в git)
 ├── literature_review.md       # обзор литературы
 ├── requirements.txt           # зависимости Python
 ├── .gitignore                 # исключения из git
@@ -46,7 +47,10 @@ HSE_VKR_Detecting_Deepfakes_In_Music/
 │       ├── 03_singfake_baseline.ipynb
 │       └── 04_two_stream.ipynb
 ├── reports/
-│   └── checkpoint2/           # отчёты по чекпоинтам
+│   ├── main-report.md         # ГЛАВНЫЙ сводный отчёт по всем ключевым результатам
+│   ├── checkpoint2/report.md  # детальный отчёт по baseline (чекпоинт 2)
+│   ├── stage4/report.md       # детальный отчёт по этапу 4 и экспериментам CtrSVDD
+│   └── singfake/report.md     # детальный отчёт по SingFake
 ├── docs/                      # документация
 └── decisions/                 # планы и наработки (в gitignore)
 ```
@@ -56,6 +60,7 @@ HSE_VKR_Detecting_Deepfakes_In_Music/
 | Файл | Назначение |
 | :--- | :--- |
 | `README.md` | Тема ВКР, команда, куратор, календарный план и этапы работ |
+| `AGENTS.md` | Соглашения проекта и требования к работе (структура, ноутбуки, отчёты, decisions, стиль, git, окружение, workflow); локальный файл, не входит в git |
 | `literature_review.md` | Обзор литературы, сравнительный анализ подходов, ожидаемые результаты |
 | `requirements.txt` | Список зависимостей: PyTorch, torchaudio, librosa, pandas и др. |
 | `.gitignore` | Исключает `data/`, `checkpoints/`, аудиофайлы, кэши Python/IDE, `decisions/` |
@@ -141,7 +146,10 @@ HSE_VKR_Detecting_Deepfakes_In_Music/
 
 | Каталог | Назначение |
 | :--- | :--- |
-| `notebooks/` | Ноутбуки по задачам в подпапках: `ctrsvdd/` (01–07), `singfake/` (01) |
+| `notebooks/` | Ноутбуки по задачам в подпапках: `ctrsvdd/` (01–11), `singfake/` (01–04) |
+| `reports/main-report.md` | **Главный сводный отчёт**: ключевые результаты, выводы, ограничения, навигация |
 | `reports/checkpoint2/` | Отчёт, графики и таблицы метрик по чекпоинту 2 |
+| `reports/stage4/` | Отчёт по этапу 4: улучшенный baseline, LOGO, augmentation, Demucs, ablation |
+| `reports/singfake/` | Отчёт по SingFake: сбор, EDA, baseline, mixtures, two-stream |
 | `docs/` | Документация (включая этот файл и текст ВКР) |
 | `decisions/` | Планы (`plans/`) и сделанное (`implemented/`) в `.md`; не входит в git |
