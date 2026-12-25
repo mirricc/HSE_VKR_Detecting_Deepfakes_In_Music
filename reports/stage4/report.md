@@ -117,6 +117,18 @@ Early stop на 22-й эпохе (лучший val — эпоха 17).
 
 T03 (baseline): aac 19.18%, mp3 19.46%, opus 22.21%, vorbis 19.82%. Сильный domain shift; T04 — сложнее всего; обучение на целевом датасете критично.
 
+### SingFake: mixtures и two-stream (25.12)
+
+| set | Vocals (03) | Mixtures (03) | Two-stream (04) |
+| :--- | :--- | :--- | :--- |
+| T01 | **12.62%** / 0.9391 | 22.94% / 0.8662 | 13.79% / 0.9254 |
+| T02 | **18.26%** / 0.9061 | 29.99% / 0.7725 | 18.58% / 0.8892 |
+| T04 | 30.80% / 0.7306 | 34.32% / 0.6588 | 30.31% / 0.8005 |
+
+T03 two-stream: aac 18.82%, mp3 20.85%, opus 23.33%, vorbis 20.58%. **Вывод:** vocals ≫ mixtures; two-stream ≈ vocals (прирост незначим).
+
+**Повторный прогон 03 vocals (25.12, восстановление `singfake_best_vocals.pt` после затёртого mixtures-прогоном):** T01 17.01% / 0.9019, T02 19.21% / 0.8965, T04 30.31% / 0.7865; T03 aac 19.81 / mp3 19.74 / opus 23.44 / vorbis 22.49. Подробно — `reports/singfake/report.md`.
+
 ## Эксперимент: source-weighted sampler на CtrSVDD (06, 24.12)
 
 Попытка исправить дисбаланс источника `acesinger`: `WeightedRandomSampler` по `source` (alpha=0.5; доли: m4singer 51.1%, kising 35.6%, acesinger 13.3%).

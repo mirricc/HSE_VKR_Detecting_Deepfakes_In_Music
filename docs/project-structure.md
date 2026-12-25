@@ -43,7 +43,8 @@ HSE_VKR_Detecting_Deepfakes_In_Music/
 │   └── singfake/
 │       ├── 01_singfake_prepare.ipynb
 │       ├── 02_singfake_eda.ipynb
-│       └── 03_singfake_baseline.ipynb
+│       ├── 03_singfake_baseline.ipynb
+│       └── 04_two_stream.ipynb
 ├── reports/
 │   └── checkpoint2/           # отчёты по чекпоинтам
 ├── docs/                      # документация
